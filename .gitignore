@@ -1,0 +1,6 @@
+# Database
+bookmarks.db
+
+# Go binary
+/cmd/api/api
+*.exe
